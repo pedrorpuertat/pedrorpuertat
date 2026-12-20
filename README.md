@@ -1,26 +1,23 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello%20There!&height=100&section=header&fontColor=fff)
+# Hola, soy Pedro Puerta 👋
 
-### Let's talk here 💬
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/pedro-puerta-b3b9aa51/)
-  
-### A litle bit about me:
-- 🌱 I am a Wordpress Developer and Devops BUT, I am training as a Devops Engineer
-- 🔭 I am looking to improve my knowledge in Cloud Computing.
-- 💬 Ask me about Wordpress, PHP, Linux, Apache, Mysql, CI/CD, etc.
+**Desarrollador WordPress / PHP | DevOps**
 
-### Some tools I use every day
+Tengo 9 años de experiencia en WordPress y más de 100 sitios entre desarrollo, mantenimiento y despliegues. También administro servidores Ubuntu en AWS, Google Cloud y Azure, y automatizo despliegues en Docker.
 
-[![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?logo=amazon-web-services&logoColor=white)](#)
-[![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?logo=bitbucket&logoColor=fff)](#)
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=Cloudflare&logoColor=white)](#)
-![Azure](https://img.shields.io/badge/-Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=white)
-[![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](#)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
-[![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
-[![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)](#)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Wordpress](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+📍 Río Cuarto, Córdoba, Argentina  
+📫 [LinkedIn](https://www.linkedin.com/in/pedro-puerta-b3b9aa51/) | ppuerta86@hotmail.com
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=fff&height=100&section=footer)
+### Con qué trabajo
+
+- **Desarrollo:** WordPress, PHP, JavaScript, HTML5, CSS3
+- **DevOps:** Docker, GitHub Actions, Bitbucket Pipelines
+- **Servidores y nube:** Ubuntu, Apache, Nginx, AWS, Google Cloud, Azure, Cloudflare
+- **Bases de datos:** MySQL, PostgreSQL, MongoDB, SQL Server, Redis
+
+### Proyectos de formación en DevOps
+
+- [Servidor en AWS con Terraform y GitHub Actions](https://github.com/pedrorpuertat/terraform-educacion-it)
+- [Aplicación NestJS y MongoDB en Kubernetes con Helm](https://github.com/pedrorpuertat/educacion-it-kubernete-helmer-chart)
+- [Despliegue de un sitio con Ansible y Jenkins](https://github.com/pedrorpuertat/ansible-cicd)
+- [Publicación de imágenes Docker con GitHub Actions](https://github.com/pedrorpuertat/nodejs-helloworld-app-docker-hub-and-git-actions)
+
